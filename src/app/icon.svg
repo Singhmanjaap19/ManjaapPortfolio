@@ -1,0 +1,25 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100" height="100" rx="22" fill="#06363A" />
+  <text
+    x="43"
+    y="57"
+    text-anchor="middle"
+    fill="#DFB995"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="50"
+    font-weight="600"
+  >M</text>
+  <text
+    x="63"
+    y="76"
+    text-anchor="middle"
+    fill="#DFB995"
+    stroke="#06363A"
+    stroke-width="6.5"
+    stroke-linejoin="round"
+    paint-order="stroke fill"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="52"
+    font-weight="600"
+  >S</text>
+</svg>
